@@ -14,7 +14,7 @@
         "bex/behat-step-time-logger": "^2.0",
         "dealerdirect/phpcodesniffer-composer-installer": "^0.7.0 || ^1.0",
         "drupal/core-dev": ">=9",
-        "edgedesign/phpqa": "dev-master",
+        "edgedesign/phpqa": "^1.28",
         "metadrop/behat-contexts": "^1.0",
         "metadrop/scripthor": "^4.0",
         "phpspec/prophecy-phpunit": "^2 || ^1",
@@ -31,12 +31,7 @@
         "drupal/image_styles_generator": "^1.0",
         "drupal/config_inspector": "^2.1",
         "liborm85/composer-vendor-cleaner": "^1.7",
-        "phpmd/phpmd": "^2.1"
-    },
-    "extra": {
-        "package-comments": {
-            "edgedesign/phpqa": "Master version is required because latest version (1.26.2) are not compatible with latest phpcpd version"
-        }
+        "phpmd/phpmd": "^2.1 || ^3.0"
     },
     "config": {
         "allow-plugins": {
